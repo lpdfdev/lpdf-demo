@@ -46,7 +46,7 @@ else
 
                     L.Column(new() { Background = "#f0f4ff", Padding = "16pt", Gap = "6pt" }, [
                         L.Text(new() { Bold = true }, [L.Raw("Key facts")]),
-                        L.Text(L.NoAttr, [L.Raw("• Engine: Lpdfio.Lpdf (WASI / Wasmtime)")]),
+                        L.Text(L.NoAttr, [L.Raw("• Engine: Lpdf (WASI / Wasmtime)")]),
                         L.Text(L.NoAttr, [L.Raw($"• Generated: {DateTime.UtcNow:yyyy-MM-dd HH:mm} UTC")]),
                     ]),
 

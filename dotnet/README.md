@@ -1,6 +1,6 @@
 # Lpdf .NET demo
 
-A .NET program that renders an XML document, or a document built in code, to a PDF file with [`Lpdfio.Lpdf`](https://www.nuget.org/packages/Lpdfio.Lpdf).
+A .NET program that renders an XML document, or a document built in code, to a PDF file with [`Lpdf`](https://www.nuget.org/packages/Lpdf).
 
 ## Requirements
 
@@ -55,4 +55,4 @@ docker run --rm -v "./examples:/examples" lpdf-dotnet-demo /examples/example3.xm
 
 - [lpdf.io/docs](https://lpdf.io/docs/)
 - [XML schema](https://lpdf.io/schema/lpdf.xsd)
-- [Lpdfio.Lpdf on NuGet](https://www.nuget.org/packages/Lpdfio.Lpdf)
+- [Lpdf on NuGet](https://www.nuget.org/packages/Lpdf)

@@ -7,7 +7,7 @@ One small program per Lpdf SDK that renders an XML document, or a document built
 | JavaScript | [@lpdfio/lpdf](https://www.npmjs.com/package/@lpdfio/lpdf) | [node/](node/) |
 | Python | [lpdfio-lpdf](https://pypi.org/project/lpdfio-lpdf/) | [python/](python/) |
 | Java | [io.lpdf:lpdf](https://central.sonatype.com/artifact/io.lpdf/lpdf) | [java/](java/) |
-| C# | [Lpdfio.Lpdf](https://www.nuget.org/packages/Lpdfio.Lpdf) | [dotnet/](dotnet/) |
+| C# | [Lpdf](https://www.nuget.org/packages/Lpdf) | [dotnet/](dotnet/) |
 | PHP | [lpdfio/lpdf](https://packagist.org/packages/lpdfio/lpdf) | [php/](php/) |
 
 Each demo's README shows how to run it on your machine or in Docker.

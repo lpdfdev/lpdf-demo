@@ -4,11 +4,11 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>io.lpdf</groupId>
+    <groupId>dev.lpdf</groupId>
     <artifactId>lpdf-java-demo</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
-    <description>Standalone demo for io.lpdf:lpdf — installs from Maven Central and renders a PDF</description>
+    <description>Standalone demo for dev.lpdf:lpdf — installs from Maven Central and renders a PDF</description>
 
     <properties>
         <maven.compiler.release>17</maven.compiler.release>
@@ -17,9 +17,9 @@
 
     <dependencies>
         <dependency>
-            <groupId>io.lpdf</groupId>
+            <groupId>dev.lpdf</groupId>
             <artifactId>lpdf</artifactId>
-            <version>0.39.0</version>
+            <version>0.42.0</version>
         </dependency>
     </dependencies>
 

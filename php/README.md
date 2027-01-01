@@ -1,6 +1,6 @@
 # Lpdf PHP demo
 
-A PHP program that renders an XML document, or a document built in code, to a PDF file with [`lpdfio/lpdf`](https://packagist.org/packages/lpdfio/lpdf).
+A PHP program that renders an XML document, or a document built in code, to a PDF file with [`lpdfdev/lpdf`](https://packagist.org/packages/lpdfdev/lpdf).
 
 ## Requirements
 
@@ -58,6 +58,6 @@ docker run --rm -v "./examples:/examples" lpdf-php-demo /examples/example3.xml /
 
 ## Docs
 
-- [lpdf.io/docs](https://lpdf.io/docs/)
-- [XML schema](https://lpdf.io/schema/lpdf.xsd)
-- [lpdfio/lpdf on Packagist](https://packagist.org/packages/lpdfio/lpdf)
+- [lpdf.dev/docs](https://lpdf.dev/docs/)
+- [XML schema](https://lpdf.dev/schema/lpdf.xsd)
+- [lpdfdev/lpdf on Packagist](https://packagist.org/packages/lpdfdev/lpdf)

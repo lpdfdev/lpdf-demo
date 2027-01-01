@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lpdf version="1"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:noNamespaceSchemaLocation="https://lpdf.io/schema/lpdf.xsd">
+  xsi:noNamespaceSchemaLocation="https://lpdf.dev/schema/lpdf.xsd">
   <tokens>
     <space xs="4pt" s="8pt" m="12pt" l="16pt" xl="20pt" xxl="24pt" />
     <colors>

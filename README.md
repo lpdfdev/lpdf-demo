@@ -4,11 +4,11 @@ One small program per Lpdf SDK that renders an XML document, or a document built
 
 | Language | Package | Demo |
 |---|---|---|
-| JavaScript | [@lpdfio/lpdf](https://www.npmjs.com/package/@lpdfio/lpdf) | [node/](node/) |
-| Python | [lpdfio-lpdf](https://pypi.org/project/lpdfio-lpdf/) | [python/](python/) |
-| Java | [io.lpdf:lpdf](https://central.sonatype.com/artifact/io.lpdf/lpdf) | [java/](java/) |
+| JavaScript | [@lpdfdev/lpdf](https://www.npmjs.com/package/@lpdfdev/lpdf) | [node/](node/) |
+| Python | [lpdfdev-lpdf](https://pypi.org/project/lpdfdev-lpdf/) | [python/](python/) |
+| Java | [dev.lpdf:lpdf](https://central.sonatype.com/artifact/dev.lpdf/lpdf) | [java/](java/) |
 | C# | [Lpdf](https://www.nuget.org/packages/Lpdf) | [dotnet/](dotnet/) |
-| PHP | [lpdfio/lpdf](https://packagist.org/packages/lpdfio/lpdf) | [php/](php/) |
+| PHP | [lpdfdev/lpdf](https://packagist.org/packages/lpdfdev/lpdf) | [php/](php/) |
 
 Each demo's README shows how to run it on your machine or in Docker.
 
@@ -29,5 +29,5 @@ docker run --rm -v "./examples:/examples" lpdf-node-demo /examples/example1.xml 
 
 ## Docs
 
-- [lpdf.io/docs](https://lpdf.io/docs/)
-- [XML schema](https://lpdf.io/schema/lpdf.xsd)
+- [lpdf.dev/docs](https://lpdf.dev/docs/)
+- [XML schema](https://lpdf.dev/schema/lpdf.xsd)

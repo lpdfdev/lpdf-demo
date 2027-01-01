@@ -17,7 +17,7 @@
 
 const { readFileSync, writeFileSync } = require('node:fs');
 const { resolve } = require('node:path');
-const { L, NoAttr } = require('@lpdfio/lpdf');
+const { L, NoAttr } = require('@lpdfdev/lpdf');
 
 (async () => {
   const args = process.argv.slice(2);
@@ -46,7 +46,7 @@ const { L, NoAttr } = require('@lpdfio/lpdf');
 
             L.column({ background: '#f0f4ff', padding: '16pt', gap: '6pt' }, [
               L.text({ bold: true }, ['Key facts']),
-              L.text(NoAttr, ['• Engine: @lpdfio/lpdf (WASM / Node.js)']),
+              L.text(NoAttr, ['• Engine: @lpdfdev/lpdf (WASM / Node.js)']),
               L.text(NoAttr, [`• Generated: ${now} UTC`]),
             ]),
 

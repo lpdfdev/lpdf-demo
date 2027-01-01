@@ -55,7 +55,7 @@ if (isset($argv[2])) {
 
                     L::column(new ColumnAttr(background: '#f0f4ff', padding: '16pt', gap: '6pt'), [
                         L::text(new TextAttr(bold: true), ['Key facts']),
-                        L::text(NoAttr, ['• Engine: lpdfio/lpdf (WASI / wasmtime)']),
+                        L::text(NoAttr, ['• Engine: lpdfdev/lpdf (WASI / wasmtime)']),
                         L::text(NoAttr, ["• Generated: $generated"]),
                     ]),
 

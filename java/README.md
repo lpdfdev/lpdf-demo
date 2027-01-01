@@ -1,6 +1,6 @@
 # Lpdf Java demo
 
-A Java program that renders an XML document, or a document built in code, to a PDF file with [`io.lpdf:lpdf`](https://central.sonatype.com/artifact/io.lpdf/lpdf).
+A Java program that renders an XML document, or a document built in code, to a PDF file with [`dev.lpdf:lpdf`](https://central.sonatype.com/artifact/dev.lpdf/lpdf).
 
 ## Requirements
 
@@ -57,6 +57,6 @@ docker run --rm -v "./examples:/examples" lpdf-java-demo /examples/example3.xml 
 
 ## Docs
 
-- [lpdf.io/docs](https://lpdf.io/docs/)
-- [XML schema](https://lpdf.io/schema/lpdf.xsd)
-- [io.lpdf:lpdf on Maven Central](https://central.sonatype.com/artifact/io.lpdf/lpdf)
+- [lpdf.dev/docs](https://lpdf.dev/docs/)
+- [XML schema](https://lpdf.dev/schema/lpdf.xsd)
+- [dev.lpdf:lpdf on Maven Central](https://central.sonatype.com/artifact/dev.lpdf/lpdf)

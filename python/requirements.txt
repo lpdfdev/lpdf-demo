@@ -1,1 +1,1 @@
-lpdfio-lpdf==0.39.0
+lpdfdev-lpdf==0.42.1

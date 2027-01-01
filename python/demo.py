@@ -60,7 +60,7 @@ else:
                         ColumnAttr(background="#f0f4ff", padding="16pt", gap="6pt"),
                         [
                             L.text(TextAttr(bold=True), ["Key facts"]),
-                            L.text(NoAttr, ["• Engine: lpdfio-lpdf (WASI / wasmtime)"]),
+                            L.text(NoAttr, ["• Engine: lpdfdev-lpdf (WASI / wasmtime)"]),
                             L.text(NoAttr, [f"• Generated: {generated}"]),
                         ],
                     ),

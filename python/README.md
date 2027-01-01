@@ -1,6 +1,6 @@
 # Lpdf Python demo
 
-A Python program that renders an XML document, or a document built in code, to a PDF file with [`lpdfio-lpdf`](https://pypi.org/project/lpdfio-lpdf/).
+A Python program that renders an XML document, or a document built in code, to a PDF file with [`lpdfdev-lpdf`](https://pypi.org/project/lpdfdev-lpdf/).
 
 ## Requirements
 
@@ -65,6 +65,6 @@ docker run --rm -v "./examples:/examples" lpdf-python-demo /examples/example3.xm
 
 ## Docs
 
-- [lpdf.io/docs](https://lpdf.io/docs/)
-- [XML schema](https://lpdf.io/schema/lpdf.xsd)
-- [lpdfio-lpdf on PyPI](https://pypi.org/project/lpdfio-lpdf/)
+- [lpdf.dev/docs](https://lpdf.dev/docs/)
+- [XML schema](https://lpdf.dev/schema/lpdf.xsd)
+- [lpdfdev-lpdf on PyPI](https://pypi.org/project/lpdfdev-lpdf/)

@@ -53,6 +53,6 @@ docker run --rm -v "./examples:/examples" lpdf-dotnet-demo /examples/example3.xm
 
 ## Docs
 
-- [lpdf.io/docs](https://lpdf.io/docs/)
-- [XML schema](https://lpdf.io/schema/lpdf.xsd)
+- [lpdf.dev/docs](https://lpdf.dev/docs/)
+- [XML schema](https://lpdf.dev/schema/lpdf.xsd)
 - [Lpdf on NuGet](https://www.nuget.org/packages/Lpdf)

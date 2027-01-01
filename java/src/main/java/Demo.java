@@ -11,14 +11,14 @@
 //   docker run --rm -v ./out:/out lpdf-java-demo /out/output.pdf
 //   docker run --rm -v ./my.xml:/data/input.xml:ro -v ./out:/out lpdf-java-demo /data/input.xml /out/result.pdf
 
-import static io.lpdf.L.NoAttr;
+import static dev.lpdf.L.NoAttr;
 
-import io.lpdf.ColumnAttr;
-import io.lpdf.DocumentAttr;
-import io.lpdf.L;
-import io.lpdf.LayoutAttr;
-import io.lpdf.SpanAttr;
-import io.lpdf.TextAttr;
+import dev.lpdf.ColumnAttr;
+import dev.lpdf.DocumentAttr;
+import dev.lpdf.L;
+import dev.lpdf.LayoutAttr;
+import dev.lpdf.SpanAttr;
+import dev.lpdf.TextAttr;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -62,7 +62,7 @@ class Demo {
 
                             L.column(new ColumnAttr().background("#f0f4ff").padding("16pt").gap("6pt"), List.of(
                                 L.text(new TextAttr().bold(true), List.of("Key facts")),
-                                L.text(NoAttr, List.of("• Engine: io.lpdf:lpdf (WASM compiled to JVM classes / Endive)")),
+                                L.text(NoAttr, List.of("• Engine: dev.lpdf:lpdf (WASM compiled to JVM classes / Endive)")),
                                 L.text(NoAttr, List.of("• Generated: " + generated + " UTC"))
                             )),
 
